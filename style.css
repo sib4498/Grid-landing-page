@@ -9,9 +9,9 @@
   --accent-contrast: #ffffff;
 
   --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --container-max: 1160px;
+  --container-max: 72.5rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --radius-control: 8px;
+  --radius-control: 0.5rem;
 }
 
 *,
@@ -44,8 +44,8 @@ ul {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
+  outline: 0.125rem solid var(--accent);
+  outline-offset: 0.1875rem;
 }
 
 /* Layout shell */
@@ -64,24 +64,24 @@ ul {
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
-  padding-block: 1.25rem;
-  border-bottom: 1px solid var(--border-hairline);
+  padding-block: clamp(1rem, 2.5vw, 1.5rem);
+  border-block-end: 0.0625rem solid var(--border-hairline);
   position: relative;
 }
 
 .brand__logo {
   display: block;
-  height: 28px;
+  height: 1.75rem;
   width: auto;
 }
 
 .nav-toggle {
   display: inline-grid;
   place-items: center;
-  width: 44px;
-  height: 44px;
+  width: 2.75rem;
+  height: 2.75rem;
   background: transparent;
-  border: 1px solid var(--border-hairline);
+  border: 0.0625rem solid var(--border-hairline);
   border-radius: var(--radius-control);
   cursor: pointer;
 }
@@ -90,8 +90,8 @@ ul {
 .nav-toggle__lines::before,
 .nav-toggle__lines::after {
   display: block;
-  width: 18px;
-  height: 2px;
+  width: 1.125rem;
+  height: 0.125rem;
   background-color: var(--ink-primary);
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
@@ -104,15 +104,15 @@ ul {
 .nav-toggle__lines::after {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
 }
 
 .nav-toggle__lines::before {
-  top: -6px;
+  inset-block-start: -0.375rem;
 }
 
 .nav-toggle__lines::after {
-  top: 6px;
+  inset-block-start: 0.375rem;
 }
 
 .site-nav {
@@ -122,10 +122,10 @@ ul {
 .site-nav.is-open {
   display: block;
   position: absolute;
-  top: calc(100% + 1px);
+  inset-block-start: calc(100% + 0.0625rem);
   inset-inline: 0;
   background-color: var(--bg-surface);
-  border-bottom: 1px solid var(--border-hairline);
+  border-block-end: 0.0625rem solid var(--border-hairline);
   padding: 1rem var(--gutter);
   z-index: 20;
 }
@@ -164,14 +164,14 @@ ul {
 }
 
 .hero__description {
-  margin-top: 1.25rem;
+  margin-block-start: 1.25rem;
   color: var(--ink-secondary);
   font-size: clamp(1rem, 1.4vw, 1.125rem);
   max-width: 48ch;
 }
 
 .hero__actions {
-  margin-top: 2rem;
+  margin-block-start: 2rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -185,7 +185,7 @@ ul {
   border-radius: var(--radius-control);
   font-weight: 600;
   font-size: 0.95rem;
-  border: 1px solid transparent;
+  border: 0.0625rem solid transparent;
 }
 
 .btn--primary {
@@ -202,15 +202,15 @@ ul {
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--border-hairline);
-  border-left: 1px solid var(--border-hairline);
+  border-block-start: 0.0625rem solid var(--border-hairline);
+  border-inline-start: 0.0625rem solid var(--border-hairline);
   background-color: var(--bg-surface);
 }
 
 .stat-card {
   padding: clamp(1.25rem, 3vw, 2.25rem);
-  border-right: 1px solid var(--border-hairline);
-  border-bottom: 1px solid var(--border-hairline);
+  border-inline-end: 0.0625rem solid var(--border-hairline);
+  border-block-end: 0.0625rem solid var(--border-hairline);
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
@@ -235,8 +235,8 @@ ul {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-block: 1.25rem;
-  border-top: 1px solid var(--border-hairline);
+  padding-block: clamp(1rem, 2.5vw, 1.5rem);
+  border-block-start: 0.0625rem solid var(--border-hairline);
   color: var(--ink-secondary);
   font-size: 0.875rem;
 }
