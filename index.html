@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Mentor | Grid landing page</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <img class="brand__logo" src="./assets/logo.svg" alt="Education nonprofit logo">
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__lines" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a href="#mission">Mission</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top" class="hero">
+      <section class="hero__copy" aria-labelledby="hero-heading">
+        <h1 id="hero-heading" class="hero__title">
+          Expanding access to foundational learning
+        </h1>
+        <p class="hero__description">
+          We partner with local educators and communities to deliver open study materials,
+          mentorship, and classroom tools where they are needed most.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#programs">Explore programs</a>
+          <a class="btn btn--ghost" href="#contact">Partner with us</a>
+        </div>
+      </section>
+
+      <section id="impact" class="stats-panel" aria-label="Impact metrics">
+        <ul class="stats-grid">
+          <li class="stat-card">
+            <span class="stat-card__value">120k+</span>
+            <span class="stat-card__label">Students reached</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-card__value">480</span>
+            <span class="stat-card__label">Partner schools</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-card__value">94%</span>
+            <span class="stat-card__label">Course completion</span>
+          </li>
+          <li class="stat-card">
+            <span class="stat-card__value">3.2k</span>
+            <span class="stat-card__label">Volunteer mentors</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <p class="site-footer__note">Open Education Initiative &middot; Built for community classrooms</p>
+      <ul class="site-footer__links">
+        <li><a href="#mission">Privacy</a></li>
+        <li><a href="#programs">Annual Report</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>
